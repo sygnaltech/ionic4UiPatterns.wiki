@@ -20,3 +20,5 @@ In addition to the above CRUD foundation, we want the ability to support;
 + Full form data validation, with field-level error messages and error styling.
 + Handling and two-way binding of ENUM field data from our DTO.
 + Support for Markdown in IONIC pages, for easier on-screen documentation.
+
+[[https://github.com/sygnaltech/ionic4UIPatterns/blob/master/wiki/enums.png|alt=octocat]]
