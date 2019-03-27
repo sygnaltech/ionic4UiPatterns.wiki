@@ -21,4 +21,10 @@ In addition to the above CRUD foundation, we want the ability to support;
 + Handling and two-way binding of ENUM field data from our DTO.
 + Support for Markdown in IONIC pages, for easier on-screen documentation.
 
+[[https://github.com/sygnaltech/ionic4UIPatterns/blob/master/wiki/create.png|alt=octocat]]
+
+[[https://github.com/sygnaltech/ionic4UIPatterns/blob/master/wiki/update.png|alt=octocat]]
+
 [[https://github.com/sygnaltech/ionic4UIPatterns/blob/master/wiki/enums.png|alt=octocat]]
+
+[[https://github.com/sygnaltech/ionic4UIPatterns/blob/master/wiki/validation.png|alt=octocat]]
